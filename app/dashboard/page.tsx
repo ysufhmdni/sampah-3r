@@ -111,6 +111,7 @@ export default function EdukasiSampahPage() {
       <JenisSampah />
       <CaraMemilah />
       <Kuis />
+      <BankSampah />
       <TipsPraktis />
       <Footer />
     </div>
@@ -131,6 +132,7 @@ function Nav() {
           <a href="#jenis" className="hover:text-emerald-700">Jenis Sampah</a>
           <a href="#cara" className="hover:text-emerald-700">Cara Memilah</a>
           <a href="#kuis" className="hover:text-emerald-700">Kuis</a>
+          <a href="#bank-sampah" className="hover:text-emerald-700">Bank Sampah</a>
         </div>
         <a
           href="#kuis"
@@ -418,6 +420,63 @@ function Kuis() {
             </button>
           </div>
         )}
+      </div>
+    </section>
+  );
+}
+
+function BankSampah() {
+  return (
+    <section
+      id="bank-sampah"
+      className="px-6 md:px-10 py-16 max-w-4xl mx-auto"
+    >
+      <div className="text-center mb-10">
+        <h2 className="text-2xl md:text-3xl font-bold mb-3">
+          Bank Sampah
+        </h2>
+        <p className="text-[#4B5B4D] max-w-2xl mx-auto leading-relaxed">
+          Bank Sampah adalah tempat di mana masyarakat dapat menyetorkan sampah
+          yang masih memiliki nilai guna, seperti botol plastik, kertas, kaleng,
+          dan kaca. Sampah yang telah dipilah akan ditimbang, dicatat sebagai
+          tabungan, kemudian didaur ulang atau dijual kembali. Melalui Bank
+          Sampah, masyarakat tidak hanya membantu menjaga kebersihan lingkungan,
+          tetapi juga memperoleh manfaat ekonomi dari sampah yang dikelola
+          dengan baik.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="bg-white rounded-2xl p-6 border border-black/5 shadow-sm">
+          <h3 className="font-semibold text-emerald-700 mb-2">
+            1. Pilah Sampah
+          </h3>
+          <p className="text-sm text-[#4B5B4D]">
+            Pisahkan sampah yang dapat didaur ulang seperti plastik, kertas,
+            kaleng, dan botol dari sampah organik.
+          </p>
+        </div>
+
+        <div className="bg-white rounded-2xl p-6 border border-black/5 shadow-sm">
+          <h3 className="font-semibold text-emerald-700 mb-2">
+            2. Setorkan ke Bank Sampah
+          </h3>
+          <p className="text-sm text-[#4B5B4D]">
+            Sampah yang telah dipilah dibawa ke Bank Sampah untuk ditimbang dan
+            dicatat sebagai tabungan.
+          </p>
+        </div>
+
+        <div className="bg-white rounded-2xl p-6 border border-black/5 shadow-sm">
+          <h3 className="font-semibold text-emerald-700 mb-2">
+            3. Dapatkan Manfaat
+          </h3>
+          <p className="text-sm text-[#4B5B4D]">
+            Selain lingkungan menjadi lebih bersih, masyarakat juga dapat
+            memperoleh nilai ekonomi dari hasil penjualan sampah yang telah
+            dikumpulkan.
+          </p>
+        </div>
       </div>
     </section>
   );
